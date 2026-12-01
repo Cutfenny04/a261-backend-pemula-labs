@@ -14,7 +14,9 @@
   "description": "",
   "dependencies": {
     "express": "^5.1.0",
-    "nanoid": "^5.1.5"
+    "joi": "^18.3.2",
+    "nanoid": "^5.1.5",
+    "pg": "^8.23.1"
   },
   "devDependencies": {
     "@eslint/js": "^9.28.0",
